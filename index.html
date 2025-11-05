@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="icon" href="loanimg.png">
+    <title>Smart Loan-Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="main">
+        <form>
+            <div class="headline">Smart Loan-Calculator</div>
+            <div class="box">
+                <div id="loan" class="line">
+                    <div class="photo1"><i class="fa-solid fa-indian-rupee-sign"></i></div>
+                    <div class="photo11">
+                        <input type="number" placeholder="loan amount" class="bt1">
+                    </div>
+
+                </div>
+                <div id="loan" class="line">
+                    <div class="photo1"><i class="fa-solid fa-percent"></i></div>
+                    <div class="photo11">
+                        <input type="number" placeholder="enter interest" class="bt1">
+                    </div>
+
+                </div>
+                <div id="loan" class="line">
+                    <div class="photo1"><i class="fa-solid fa-calendar-days"></i></div>
+                    <div class="photo11">
+                        <input type="number" placeholder="years to pay" class="bt1">
+                    </div>
+
+                </div>
+                <div id="cal">
+                        <button class="bt5">CALCULATE </button>
+                </div>
+        </form>
+
+
+
+                <div class="loading">
+                    <div class="spinner"></div>
+                </div>
+
+
+
+
+                <div class="results">
+                    <div class="text">Monthly Payment</div>
+                    <div class="res">0</div>
+                </div>
+                <div class="results1">
+                    <div class="text">Total Payment</div>
+                    <div class="res">0</div>
+                </div>
+                <div class="results2">
+                    <div class="text">Total Interest</div>
+                    <div class="res">0</div>
+                </div>
+
+            </div>
+        
+
+        
+
+
+       
+    </div>
+    <script src="main.js"></script>
+
+</body>
+</html>
